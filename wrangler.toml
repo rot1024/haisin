@@ -1,0 +1,13 @@
+name = "haisin"
+main = "src/index.ts"
+compatibility_date = "2025-08-20"
+
+[[kv_namespaces]]
+binding = "RSS_STATE"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+MAX_POSTS_PER_FEED = "5"
